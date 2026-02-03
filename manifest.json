@@ -1,0 +1,21 @@
+{
+  "manifest_version": 3,
+  "name": "Base64 Decoder Replace",
+  "version": "1.0.0",
+  "description": "Right-click selected text to Base64-decode and replace it in the page.",
+  "icons": {
+    "16": "icon16.png",
+    "32": "icon32.png",
+    "48": "icon48.png",
+    "128": "icon128.png"
+  },
+  "permissions": [
+    "contextMenus",
+    "scripting",
+    "activeTab"
+  ],
+  "background": {
+    "service_worker": "background.js",
+    "type": "module"
+  }
+}
